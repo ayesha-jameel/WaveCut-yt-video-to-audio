@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  background: #101111;
+  color: #f4f5ef;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 75% 0, #242d1e, transparent 40rem);
+}
+
+.accent { color: #c4f584; }
+.brand-mark {
+  display: grid;
+  place-content: center;
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  border-radius: .65rem;
+  color: #19220e;
+  background: #c4f584;
+  font-size: .78rem;
+}
+.panel { background: #191c19; border: 1px solid #343b32; }
+.control, .secondary, .primary, .choice {
+  border-radius: .7rem;
+  padding: .7rem .85rem;
+  min-height: 2.85rem;
+}
+.control { background: #111311; border: 1px solid #50564d; }
+.control[aria-invalid="true"] { border-color: #fda4af; }
+.secondary, .choice { background: #242923; border: 1px solid #50564d; }
+.primary { background: #c4f584; color: #17210d; font-weight: 750; }
+.secondary { font-weight: 650; }
+.choice { display: grid; place-items: center; cursor: pointer; font-weight: 650; }
+.choice:has(:checked) { border-color: #c4f584; background: #304129; color: #d4f9a2; }
+button:not(:disabled) { cursor: pointer; }
+button:disabled { opacity: .5; }
+:focus-visible, .choice:has(:focus-visible) { outline: 2px solid #c4f584; outline-offset: 3px; }
+progress { accent-color: #c4f584; }
